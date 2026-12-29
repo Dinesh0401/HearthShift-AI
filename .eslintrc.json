@@ -12,7 +12,7 @@
     "browser": true,
     "es2022": true,
     "node": true
-  },
+  }, 
   "rules": {
     "@typescript-eslint/no-unused-vars": [
       "warn",
